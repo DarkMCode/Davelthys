@@ -292,6 +292,7 @@ main { flex: 1; padding-bottom: 3rem; }
 .videos h2 { margin: 0 0 .25rem; color: var(--shiny); font-size: 1.6rem; text-align: center; }
 .videos .note { margin: 0 0 .75rem; text-align: center; }
 .video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius); background: #000; }
+.video-soon { display: flex; align-items: center; justify-content: center; border: 1px dashed var(--border); color: var(--muted); font-size: 1.2rem; letter-spacing: .05em; }   /* emplacement d’une vidéo pas encore publiée */
 
 /* Actualités */
 .news { max-width: var(--text-max); margin-inline: auto; }
